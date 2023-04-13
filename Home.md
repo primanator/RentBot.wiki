@@ -1,18 +1,5 @@
 # Project Wiki
 
-## Table of Contents
-
-1. [Project Overview](#project-overview)
-2. [Prerequisites](#prerequisites)
-3. [Azure Functions Setup](#azure-functions-setup)
-4. [Telegram Webhook Setup](#telegram-webhook-setup)
-5. [Project Structure](#project-structure)
-6. [Deployment](#deployment)
-7. [Configuration](#configuration)
-8. [Testing](#testing)
-9. [Security](#security)
-10. [Further Resources](#further-resources)
-
 ## Project Overview
 
 This project is a rental bot built using .NET Core and Azure Functions to handle incoming requests from a Telegram webhook. The bot assists users in finding rental property from Airbnb, communicating with property owner and exploring property heighborhood. The open-source Telegram.Bot library is utilized as a .NET client for communicating with users via the Telegram API. Additionally, Azure Blob Storage is employed to store property photos securely and efficiently.
