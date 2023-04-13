@@ -61,7 +61,6 @@ For more information on these methods, refer to the [official Telegram API docum
 
 ## Project Structure
 ![image](https://user-images.githubusercontent.com/14960924/231897036-ae587c0f-e964-419a-894e-ef20eff1b789.png)
-![image](https://user-images.githubusercontent.com/14960924/231902202-a425714b-05a2-4139-a0aa-f921a3489609.png)
 
 The structure of the project can be summarized as follows:
 
@@ -78,6 +77,7 @@ The structure of the project can be summarized as follows:
     - `LinkedCommand`: A class that implements the `ILinkedCommand` interface, providing a concrete implementation for handling and linking commands.
 
 ### Algorithms for setting up linked command structure
+![image](https://user-images.githubusercontent.com/14960924/231902202-a425714b-05a2-4139-a0aa-f921a3489609.png)
 
 The linked command structure is created by initializing `LinkedCommand` objects and assigning them as `ChildCommands` of their parent commands. This creates a hierarchical structure that allows for easy traversal and execution of commands based on user input.
 
