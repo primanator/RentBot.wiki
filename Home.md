@@ -83,25 +83,6 @@ By following this approach, you can easily extend the command structure by addin
 2. Publish the project to your Azure Functions account.
 3. Configure continuous integration and delivery (CI/CD) pipelines if desired.
 
-## Configuration
-
-- Set up environment variables and connection strings for your project, such as the Telegram Bot API token `"BOT_SECRET"` configuration value.
-- Blob Storage connection string `"STORAGE_CONNECTION_STR"`.
-- Container details by setting and `"CONTAINER_NAME"` value in configuration.
-- Configure any other settings required for the project to run correctly.
-
-## Testing
-
-- Test the project locally using Azure Functions Core Tools.
-- Test the webhook using tools like Postman or by interacting with the Telegram bot.
-- It is a preferred way to introduce your new code by covering it with Unit tests.
-- Performance and integration testing - at will.
-
-## Security
-
-- Secure your Azure Functions by following best practices for authentication and authorization.
-- Protect sensitive information by using environment variables and Azure Key Vault.
-
 ## Further Resources
 
 - [Azure Functions documentation](https://docs.microsoft.com/en-us/azure/azure-functions/)
