@@ -47,7 +47,7 @@ To set up and manage the webhook using Postman, you can make the following reque
 For more information on these methods, refer to the [official Telegram API documentation](https://core.telegram.org/bots/api#setwebhook).
 
 ## Project Structure
-![image](https://user-images.githubusercontent.com/14960924/231897036-ae587c0f-e964-419a-894e-ef20eff1b789.png)
+![image](https://github.com/primanator/RentBot/assets/14960924/078b2e0e-04db-42f5-b143-af1ff0d599e4)   ![image](https://user-images.githubusercontent.com/14960924/231902202-a425714b-05a2-4139-a0aa-f921a3489609.png)
 
 The structure of the project can be summarized as follows:
 
@@ -64,7 +64,6 @@ The structure of the project can be summarized as follows:
     - `LinkedCommand`: A class that implements the `ILinkedCommand` interface, providing a concrete implementation for handling and linking commands.
 
 ### Algorithms for setting up linked command structure
-![image](https://user-images.githubusercontent.com/14960924/231902202-a425714b-05a2-4139-a0aa-f921a3489609.png)
 
 The linked command structure is created by initializing `LinkedCommand` objects and assigning them as `ChildCommands` of their parent commands. This creates a hierarchical structure that allows for easy traversal and execution of commands based on user input.
 
@@ -76,6 +75,16 @@ Here's a step-by-step explanation of how the linked command structure is set up:
 4. Add the created `LinkedCommand` objects as `ChildCommands` to their respective parent commands. For example, if the `/start` command should lead to the "places" command, add the "places" `LinkedCommand` object to the `ChildCommands` list of the `/start` command.
 
 By following this approach, you can easily extend the command structure by adding new `LinkedCommand` objects with the appropriate parent-child relationships and associated methods for handling the commands.
+
+### Breadth-First Search (BFS) algorithm
+
+BFS is a simple strategy in which a root node is expanded first, then all the successors of the root node are expanded next, then their successors, and so on. In general, all nodes are expanded at a given depth in the search tree before any nodes at the next level are expanded.
+
+In this specific instance, the algorithm starts by enqueuing the root command. Then, it enters a loop that continues as long as there are commands left in the queue.
+
+In each iteration of the loop, it dequeues a command from the queue and checks if the command message matches the target message. If a match is found, it returns the command. If not, it enqueues all of the child commands of the current command, effectively scheduling them to be searched in subsequent iterations of the loop.
+
+This is a common approach for searching through tree-like or graph-like data structures, particularly when you want to find the shortest path (or, in this case, the shortest command sequence) to the target.
 
 ## Deployment
 
