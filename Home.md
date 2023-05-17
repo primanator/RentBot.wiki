@@ -90,7 +90,7 @@ This is a common approach for searching through tree-like or graph-like data str
 
 1. Build the project in Visual Studio.
 2. Publish the project to your Azure Functions account.
-3. Configure continuous integration and delivery (CI/CD) pipelines if desired.
+3. Continuous integration and delivery (CI/CD) pipeline configured as Github Action for the `main` branch.
 
 ## Further Resources
 
